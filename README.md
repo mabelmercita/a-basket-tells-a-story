@@ -40,7 +40,7 @@ A four-page interactive Power BI report in an editorial, muted palette.
 
 ![Executive Summary](images/executive_summary.png)
 ![Retail Ecosystems](images/retail_ecosystems.png)
-![Cultural & Economic Drivers](images/cultural_drivers.png)
+![Cultural & Economic Drivers](images/cultural_economical_drivers.png)
 ![Business Implications](images/business_implications.png)
 
 ---
